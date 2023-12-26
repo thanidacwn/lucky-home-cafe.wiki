@@ -1,5 +1,5 @@
-All Endpoint  
-GET /api/menu/all
+# All Endpoint  
+## GET /api/menu/all
 return all menu
 ```
 [
@@ -52,7 +52,7 @@ return all menu
 ]
 ```
 
-GET /api/category/{category_name}/menu
+## GET /api/category/{category_name}/menu
 return all menu in category
 ```
 [
@@ -61,7 +61,7 @@ return all menu in category
 ]
 ```
 
-GET /api/menu/{name}
+## GET /api/menu/{name}
 return requested menu
 ```
 {
@@ -89,7 +89,7 @@ return requested menu
 }
 ```
 
-GET /api/category/all
+## GET /api/category/all
 return all category
 ```
 [
@@ -124,25 +124,25 @@ return all category
 ```
 
 
-GET /api/promotion/all
+## GET /api/promotion/all
 return all promotion
 
-GET /api/order/{order_queue}
+## GET /api/order/{order_queue}
 return specific order
 
-GET /api/order/all
+## GET /api/order/all
 return all order
 
-GET /api/menu/analysis/{year}/{month}
+## GET /api/menu/analysis/{year}/{month}
 return specific menu analysis
 
-GET /api/revenue/monthly/{year}/{month}
+## GET /api/revenue/monthly/{year}/{month}
 return specific monthly revenue at requested year
 
-GET /api/revenue/yearly/{year}
+## GET /api/revenue/yearly/{year}
 return specific yearly revenue at requested year
 
-POST /api/promotion/create
+## POST /api/promotion/create
 create promotion
 ```
 {
@@ -168,7 +168,7 @@ create promotion
     }
 }
 ```
-POST /api/menu/create
+## POST /api/menu/create
 create menu
 ```
 {
@@ -202,10 +202,10 @@ create menu
     }
 }
 ```
-POST /api/img/upload
+## POST /api/img/upload
 upload image
 
-POST /api/category/create (Backend only)
+## POST /api/category/create (Backend only)
 ```
 {
     category_name: {
