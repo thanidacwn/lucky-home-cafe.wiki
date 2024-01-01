@@ -52,15 +52,6 @@ return all menu
 ]
 ```
 
-## GET /api/category/{category_name}/menu
-return all menu in category
-```
-[
-    "Iced Americano",
-    "Hot Americano"
-]
-```
-
 ## GET /api/menu/{name}
 return requested menu
 ```
@@ -88,6 +79,42 @@ return requested menu
     "start_price": 45
 }
 ```
+## PUT /api/menu/edit/{menu_name}
+edit menu by menu_name
+```
+body = {
+    menu_name: {
+        type: String,
+        required: true
+    },
+    menu_category: {
+        type: String,
+        required: true
+    },
+    menu_image: {
+        type: String,
+        required: true
+    },
+    menu_sizes: {
+        type: Array,
+        required: true
+    },
+    menu_sweetness: {
+        type: Array,
+        required: true
+    },
+    menu_toppings: {
+        type: Array,
+        required: true
+    },
+    start_price: {
+        type: Number,
+        required: true
+    }
+}
+```
+## DELETE /api/menu/delete/{menu_name}
+delete specific menu
 
 ## GET /api/category/all
 return all category
@@ -122,10 +149,46 @@ return all category
     }
 ]
 ```
-
+## GET /api/category/{category_name}/menu
+return all menu in category
+```
+[
+    "Iced Americano",
+    "Hot Americano"
+]
+```
 
 ## GET /api/promotion/all
 return all promotion
+
+## PUT /api/promotion/edit/{promotion_name}
+edit promotion by promotion_name
+```
+body = {
+    promotion_name: {
+        type: String,
+        required: true
+    },
+    promotion_type: {
+        type: String,
+        required: true
+    },
+    promotion_discount: {
+        type: Number,
+        required: true
+    },
+    promotion_expired: {
+        type: Date,
+        required: true
+    },
+    promotion_image: {
+        type: String,
+        required: true
+    }
+}
+```
+## DELETE /api/promotion/delete/{promotion_name}
+delete promotion by promotion name
 
 ## GET /api/order/{order_queue}
 return specific order
@@ -145,7 +208,7 @@ return specific yearly revenue at requested year
 ## POST /api/promotion/create
 create promotion
 ```
-{
+body = {
     promotion_name: {
         type: String,
         required: true
@@ -171,7 +234,7 @@ create promotion
 ## POST /api/menu/create
 create menu
 ```
-{
+body = {
     menu_name: {
         type: String,
         required: true
@@ -207,7 +270,7 @@ upload image
 
 ## POST /api/category/create (Backend only)
 ```
-{
+body = {
     category_name: {
         type: String,
         required: true
