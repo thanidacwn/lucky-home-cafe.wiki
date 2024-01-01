@@ -199,7 +199,7 @@ return all menu in category
 ]
 ```
 
-## POST /api/category/create (Backend only)
+### POST /api/category/create (Backend only)
 ```
 body = {
     category_name: {
