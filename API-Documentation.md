@@ -1,6 +1,6 @@
 # All Endpoint  
 ## Menu Endpoint
-### - GET /api/menu/all
+### GET /api/menu/all
 return all menu
 ```
 [
@@ -53,7 +53,7 @@ return all menu
 ]
 ```
 
-- GET /api/menu/{name}
+### GET /api/menu/{name}
 return requested menu
 ```
 {
