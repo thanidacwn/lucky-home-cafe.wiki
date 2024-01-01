@@ -1,6 +1,6 @@
 # All Endpoint  
 ## Menu Endpoint
-- GET /api/menu/all
+### - GET /api/menu/all
 return all menu
 ```
 [
